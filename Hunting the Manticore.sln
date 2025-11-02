@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hunting the Manticore", "Hunting the Manticore\Hunting the Manticore.csproj", "{3F9695E6-EB78-4BE3-9AA2-BEB750612807}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F9695E6-EB78-4BE3-9AA2-BEB750612807}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F9695E6-EB78-4BE3-9AA2-BEB750612807}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F9695E6-EB78-4BE3-9AA2-BEB750612807}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F9695E6-EB78-4BE3-9AA2-BEB750612807}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3399AA05-8B10-4B81-B050-9F0BF68A2F02}
+	EndGlobalSection
+EndGlobal
